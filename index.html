@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>PulseMatch — Measure Your Chemistry</title>
+  <title>Cordate — Measure Your Chemistry</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
@@ -559,7 +559,7 @@
 <div id="screen-home" class="screen active">
   <div class="hero">
     <div class="home-logo">💗</div>
-    <h1 class="home-title">Pulse<br>Match</h1>
+    <h1 class="home-title">Cordate</h1>
     <p class="home-sub">What does your body know that your heart won't say?</p>
 
     <div class="how-it-works">
@@ -1001,7 +1001,7 @@ document.getElementById('btn-copy-url').addEventListener('click', () => {
 // Share partner link (native share sheet)
 document.getElementById('btn-share-link').addEventListener('click', async () => {
   if (navigator.share) {
-    await navigator.share({ title: 'PulseMatch', text: 'Scan your face to measure our chemistry 💗', url: partnerUrl });
+    await navigator.share({ title: 'Cordate', text: 'Scan your face to measure our chemistry 💗', url: partnerUrl });
   } else {
     navigator.clipboard.writeText(partnerUrl);
     alert('Link copied — send it to your partner!');
@@ -1014,7 +1014,7 @@ document.getElementById('btn-share-link').addEventListener('click', async () => 
 // Resend from waiting screen
 document.getElementById('btn-reshare').addEventListener('click', async () => {
   if (navigator.share) {
-    await navigator.share({ title: 'PulseMatch', url: partnerUrl });
+    await navigator.share({ title: 'Cordate', url: partnerUrl });
   } else {
     navigator.clipboard.writeText(partnerUrl);
     alert('Link copied!');
@@ -1074,9 +1074,9 @@ function startPolling() {
 btnShare.addEventListener('click', async () => {
   const score = document.getElementById('reveal-score-num').textContent;
   const label = document.getElementById('reveal-label').textContent;
-  const text  = `We just measured our chemistry with PulseMatch and scored ${score}/99 — ${label}! 💗`;
+  const text  = `We just measured our chemistry with Cordate and scored ${score}/99 — ${label}! 💗`;
   if (navigator.share) {
-    await navigator.share({ title: 'PulseMatch', text });
+    await navigator.share({ title: 'Cordate', text });
   } else {
     await navigator.clipboard.writeText(text).catch(() => {});
     alert('Result copied to clipboard!');

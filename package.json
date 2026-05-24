@@ -1,5 +1,5 @@
 {
-  "name": "pulsematch",
+  "name": "cordate",
   "version": "1.0.0",
   "description": "Chemistry scoring app — physiological synchrony between two people",
   "main": "server.js",

@@ -1,5 +1,5 @@
 'use strict';
-// PulseMatch — backend
+// Cordate — backend
 //
 // POST /api/session/init         { p1 }           → { sessionId, partnerToken }
 // POST /api/partner/:token       { p2 }           → { ok, sessionId }
@@ -239,7 +239,7 @@ const KEY  = path.join(__dirname, 'key.pem');
 const PORT       = parseInt(process.env.PORT       || '3001', 10);
 const HTTPS_PORT = parseInt(process.env.HTTPS_PORT || '3444', 10);
 
-console.log('\n💕  PulseMatch server starting…');
+console.log('\n💕  Cordate server starting…');
 http.createServer(app).listen(PORT, () =>
   console.log(`   HTTP  → http://localhost:${PORT}`));
 

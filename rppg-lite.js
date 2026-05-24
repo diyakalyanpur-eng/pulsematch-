@@ -1,4 +1,4 @@
-// rPPG Lite — HR + HRV extraction for PulseMatch
+// rPPG Lite — HR + HRV extraction for Cordate
 // Face mode only. Outputs: HR (BPM) and HRV RMSSD (ms).
 // Based on the same pipeline as AiSteth rPPG v2 but stripped to essentials.
 
